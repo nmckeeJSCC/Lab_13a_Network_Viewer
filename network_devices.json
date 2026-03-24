@@ -78,5 +78,13 @@
         "RAM": "8GB",
         "SSD_Size": "512GB",
         "Free_Space": "180GB"
+    },
+     {
+        "Name": "PC11",
+        "IP": "192.168.1.20",
+        "MAC": "00:1A:2B:3C:4D:11",
+        "RAM": "8GB",
+        "SSD_Size": "512GB",
+        "Free_Space": "185GB"
     }
 ]

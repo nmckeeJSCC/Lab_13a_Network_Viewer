@@ -30,4 +30,3 @@ label.pack()
 
 window.mainloop()
 
-print("hello world")  
